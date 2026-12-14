@@ -154,7 +154,15 @@ python tests/test_kb_retrieval.py             # 检索回归测试（不依赖�
 python tests/test_m0_benchmark.py             # M0 基准与完成度判据，当前 26/26（纯标准库，无需 torch）
 python tests/test_experience.py               # 经验体写入门槛 + 分层检索，当前 25/25
 python tests/test_verifier.py                 # 外部锚定验证器，当前 23/23
+python tests/test_baseline_eval.py            # 完成度基线判定逻辑，当前 11/11
 python tools/completion_eval.py --selfcheck   # 完成度评测器自检（mock 求解器）
+
+# 真模型完成度对照（GPU venv、清 PYTHONPATH；约 40 条 / 8 分钟）：
+unset PYTHONPATH
+KSR_CHAT_MODEL=A:/default-workspace/qwen3-1.7b \
+  .venv-gpu/Scripts/python.exe tools/baseline_eval.py --split in_kb --limit 40 --mode both
+# 用最新判定重算已落盘结果（不重跑模型）：
+python tools/rescore_baseline.py work/baseline/baseline_in_kb_run40.jsonl
 python -m ksr.experiment                      # 端到端：训练 + 六项主张实测
 python tools/attrib.py --work work-scaled     # 知识归属探针：知识到底在专家/KB/哪里都没有
 
@@ -207,6 +215,7 @@ python tests/test_kb_retrieval.py       # 6/6
 python tests/test_m0_benchmark.py       # 26/26
 python tests/test_experience.py         # 25/25
 python tests/test_verifier.py           # 23/23
+python tests/test_baseline_eval.py      # 11/11
 python tools/ksr_calc.py --selfcheck    # 退出码 0
 ```
 
