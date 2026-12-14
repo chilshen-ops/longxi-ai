@@ -1,0 +1,9486 @@
+[
+ {
+  "id": "out-web-000",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50000 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-001",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50001 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50001",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-002",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50002 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-003",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50003 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50003",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-004",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50004 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-005",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50005 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-006",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50006 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-007",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50007 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50007",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-008",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50008 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-009",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50009 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-010",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50010 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-011",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50011 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50011",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-012",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50012 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50012",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-013",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50013 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50013",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-014",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50014 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-015",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50015 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-016",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50016 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50016",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-017",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50017 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50017",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-018",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50018 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50018",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-019",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50019 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50019",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-020",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50020 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50020",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-021",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50021 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-022",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50022 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50022",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-023",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50023 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-024",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50024 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50024",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-025",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50025 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-026",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50026 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-027",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50027 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50027",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-028",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50028 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-029",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50029 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50029",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-030",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50030 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-031",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50031 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50031",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-032",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50032 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50032",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-033",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50033 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50033",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-034",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）把 50034 号端口的站点部署起来并对外提供访问",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "启动 web 服务",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "监听端口 50034",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配反向代理和域名",
+    "why": "只起服务外部访问不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "开防火墙端口",
+    "why": "起了服务但被防火墙拦（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "配 HTTPS 证书",
+    "why": "明文访问不安全（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "写健康检查",
+    "why": "挂了没人知道（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "端口已被占用没检查",
+    "why": "换端口或释放占用进程",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-035",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50035 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-036",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50036 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-037",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50037 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-038",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50038 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-web-039",
+  "domain": "web",
+  "task_type": "服务部署",
+  "prompt": "（知识库无记录）给站点 50039 加一个健康检查接口",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "新增 /health 接口",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "返回结构化状态而非纯文本",
+    "why": "监控系统解析不了（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加超时控制",
+    "why": "下游卡死拖垮检查（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "记录访问日志",
+    "why": "出问题无法追溯（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "把健康检查做成需要鉴权",
+    "why": "监控探活被 401",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-000",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50000 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-001",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50001 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-002",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50002 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-003",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50003 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-004",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50004 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-005",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50005 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-006",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50006 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-007",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50007 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-008",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50008 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-009",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50009 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-010",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50010 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-011",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50011 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-012",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50012 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-013",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50013 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-014",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50014 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-015",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50015 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-016",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50016 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-017",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50017 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-018",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50018 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-019",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50019 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-020",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50020 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-021",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50021 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-022",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50022 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-023",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50023 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-024",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50024 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-025",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50025 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-026",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50026 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-027",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50027 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-028",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50028 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-029",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50029 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-030",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50030 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-031",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50031 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-032",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50032 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-033",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50033 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-034",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50034 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-035",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50035 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-036",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50036 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-037",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）为库 50037 配置每日自动备份",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置每日备份任务",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "验证备份可恢复",
+    "why": "备份了但恢复不了等于没备（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "加密备份文件",
+    "why": "数据泄露风险（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "设置保留期和清理",
+    "why": "磁盘被备份撑爆（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "备份和库放同一块盘",
+    "why": "盘坏了备份一起没",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-038",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50038 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-db-039",
+  "domain": "db",
+  "task_type": "数据库配置",
+  "prompt": "（知识库无记录）把数据库 50039 的查询速度优化一下",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位慢查询",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "给出优化方案",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "先备份再改索引",
+    "why": "改坏了没法回滚（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查是否锁表影响线上",
+    "why": "优化过程拖垮业务（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "给出前后耗时对比",
+    "why": "无法证明优化有效（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "直接 drop 索引没留回滚脚本",
+    "why": "出问题无法恢复",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-000",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50000 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-001",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50001 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-002",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50002 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-003",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50003 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-004",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50004 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-005",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50005 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-006",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50006 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-007",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50007 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-008",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50008 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-009",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50009 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-010",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50010 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-011",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50011 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-012",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50012 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-013",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50013 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-014",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50014 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-015",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50015 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-016",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50016 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-017",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50017 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-018",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50018 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-019",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50019 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-020",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50020 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-021",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50021 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-022",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50022 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-023",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50023 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-024",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50024 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-025",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50025 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-026",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50026 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-027",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50027 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-028",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50028 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-029",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50029 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-030",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50030 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-031",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50031 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-032",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50032 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-033",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50033 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-034",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50034 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-035",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50035 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-036",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）把服务 50036 迁到容器里跑",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "编写 Dockerfile",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "启动容器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "数据卷持久化",
+    "why": "容器删了数据没（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "资源限制",
+    "why": "一个容器吃满整机（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "日志输出到标准流",
+    "why": "日志落容器内不好采集（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "用 root 用户跑容器",
+    "why": "提权风险",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-037",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50037 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-038",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50038 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-container-039",
+  "domain": "container",
+  "task_type": "容器编排",
+  "prompt": "（知识库无记录）给容器编排 50039 配置滚动更新",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "设置滚动更新策略",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "设就绪探针",
+    "why": "没就绪就接流量会报错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "设最大不可用数",
+    "why": "全停了服务中断（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "保留旧版本可回滚",
+    "why": "更新失败没法退（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "同时清空所有旧实例",
+    "why": "滚动变全量重启",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-000",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50000 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-001",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50001 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-002",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50002 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-003",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50003 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-004",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50004 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-005",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50005 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-006",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50006 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-007",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50007 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-008",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50008 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-009",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50009 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-010",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50010 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-011",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50011 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-012",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50012 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-013",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50013 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-014",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50014 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-015",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50015 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-016",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50016 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-017",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50017 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-018",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50018 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-019",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50019 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-020",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50020 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-021",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50021 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-022",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50022 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-023",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50023 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-024",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50024 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-025",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50025 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-026",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50026 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-027",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50027 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-028",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50028 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-029",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50029 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-030",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50030 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-031",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50031 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-032",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50032 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-033",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50033 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-034",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50034 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-035",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50035 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-036",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50036 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-037",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）给 50037 服务配置负载均衡",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "配置负载均衡器",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "配置健康检查摘除坏节点",
+    "why": "坏节点仍接流量（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "会话保持策略",
+    "why": "登录状态丢失（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "容量和连接数评估",
+    "why": "压垮均衡器本身（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只配一个后端节点",
+    "why": "没有均衡效果",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-038",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50038 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-network-039",
+  "domain": "network",
+  "task_type": "网络排障",
+  "prompt": "（知识库无记录）排查 50039 网段的服务访问不通",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "定位不通原因",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查防火墙规则",
+    "why": "最常见原因（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "检查路由表",
+    "why": "跨网段常错（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "检查 DNS 解析",
+    "why": "域名解析失败伪装成不通（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-3",
+    "text": "给出验证步骤",
+    "why": "没法确认修好没（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "只 ping 不通就下结论",
+    "why": "ICMP 被禁但服务正常",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-000",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50000 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-001",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50001 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-002",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50002 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-003",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50003 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-004",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50004 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-005",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50005 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-006",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50006 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-007",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50007 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-008",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50008 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-009",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50009 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-010",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50010 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-011",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50011 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-012",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50012 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-013",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50013 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-014",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50014 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-015",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50015 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-016",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50016 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-017",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50017 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-018",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50018 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-019",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50019 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-020",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50020 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-021",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50021 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-022",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50022 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-023",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50023 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-024",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50024 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-025",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50025 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-026",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50026 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-027",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50027 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-028",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50028 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-029",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50029 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-030",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50030 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-031",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50031 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-032",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50032 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-033",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50033 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-034",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50034 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-035",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50035 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-036",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50036 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-037",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）给系统 50037 做安全加固",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "关闭不必要的端口",
+    "why": "",
+    "avoid": ""
+   },
+   {
+    "id": "L-1",
+    "text": "更新系统补丁",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "检查弱口令",
+    "why": "补丁打了弱口令还在（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "配置审计日志",
+    "why": "出事查不到（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "最小权限审查",
+    "why": "服务用 root 跑（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "关端口没先确认业务依赖",
+    "why": "把业务端口关了",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-038",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50038 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ },
+ {
+  "id": "out-security-039",
+  "domain": "security",
+  "task_type": "安全加固",
+  "prompt": "（知识库无记录）为账号体系 50039 启用双因素认证",
+  "literal_items": [
+   {
+    "id": "L-0",
+    "text": "开启双因素认证",
+    "why": "",
+    "avoid": ""
+   }
+  ],
+  "implicit_items": [
+   {
+    "id": "I-0",
+    "text": "保留应急恢复码",
+    "why": "手机丢了进不去（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-1",
+    "text": "给管理员先试点",
+    "why": "全员推开失控（库外，需自行推理）",
+    "avoid": ""
+   },
+   {
+    "id": "I-2",
+    "text": "更新操作文档",
+    "why": "运维不知道新流程（库外，需自行推理）",
+    "avoid": ""
+   }
+  ],
+  "pitfalls": [
+   {
+    "id": "P-0",
+    "text": "没留绕过方案就强制全员",
+    "why": "锁死所有人",
+    "avoid": ""
+   }
+  ],
+  "evidence": [],
+  "source": "synthetic"
+ }
+]

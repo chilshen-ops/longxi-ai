@@ -151,8 +151,13 @@ export PYTHONPATH="$PWD/.venv-lib"
 python tools/ksr_calc.py --selfcheck          # 规格自校验，必须退出码 0
 python tests/test_model_core.py               # 模型核心回归测试，当前 12/12
 python tests/test_kb_retrieval.py             # 检索回归测试（不依赖库规模），当前 6/6
+python tests/test_m0_benchmark.py             # M0 基准与完成度判据，当前 26/26（纯标准库，无需 torch）
+python tools/completion_eval.py --selfcheck   # 完成度评测器自检（mock 求解器）
 python -m ksr.experiment                      # 端到端：训练 + 六项主张实测
 python tools/attrib.py --work work-scaled     # 知识归属探针：知识到底在专家/KB/哪里都没有
+
+# M0 基准（库内 500 / 库外 200 / 时序 100）重新生成，产出逐字节可复现：
+python -m bench.m0.generate
 ```
 
 这台机器满载会硬断电，实验要限流：
@@ -197,6 +202,7 @@ $g = 'C:\Program Files\Git\cmd\git.exe'
 ```bash
 python tests/test_model_core.py         # 12/12
 python tests/test_kb_retrieval.py       # 6/6
+python tests/test_m0_benchmark.py       # 26/26
 python tools/ksr_calc.py --selfcheck    # 退出码 0
 ```
 
