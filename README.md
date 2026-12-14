@@ -152,6 +152,8 @@ python tools/ksr_calc.py --selfcheck          # 规格自校验，必须退出�
 python tests/test_model_core.py               # 模型核心回归测试，当前 12/12
 python tests/test_kb_retrieval.py             # 检索回归测试（不依赖库规模），当前 6/6
 python tests/test_m0_benchmark.py             # M0 基准与完成度判据，当前 26/26（纯标准库，无需 torch）
+python tests/test_experience.py               # 经验体写入门槛 + 分层检索，当前 25/25
+python tests/test_verifier.py                 # 外部锚定验证器，当前 23/23
 python tools/completion_eval.py --selfcheck   # 完成度评测器自检（mock 求解器）
 python -m ksr.experiment                      # 端到端：训练 + 六项主张实测
 python tools/attrib.py --work work-scaled     # 知识归属探针：知识到底在专家/KB/哪里都没有
@@ -203,6 +205,8 @@ $g = 'C:\Program Files\Git\cmd\git.exe'
 python tests/test_model_core.py         # 12/12
 python tests/test_kb_retrieval.py       # 6/6
 python tests/test_m0_benchmark.py       # 26/26
+python tests/test_experience.py         # 25/25
+python tests/test_verifier.py           # 23/23
 python tools/ksr_calc.py --selfcheck    # 退出码 0
 ```
 
