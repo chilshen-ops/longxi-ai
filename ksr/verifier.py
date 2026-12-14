@@ -82,13 +82,19 @@ def tool_file_exists(path: str, fs_ok: Optional[Callable[[str], bool]] = None) -
 
 
 # ── 共识判定 ─────────────────────────────────────────────────────────────────
-def verify(checks: List[Check], *, require_kinds: int = 2,
+def verify(checks: List[Check], *, min_independent: int = 2,
            require_all_pass: bool = True) -> VerifyResult:
-    """汇总判定：至少 require_kinds 类外部判据，且（默认）全部通过。"""
+    """汇总判定：外部判据（rule/tool/human）里至少有 min_independent 条**独立**判据，
+    且（默认）全部通过。
+
+    独立 = 判据名去重。此前按 kind 计数要求"至少 2 类"，但问答/任务的证据天然都是
+    rule 类，导致永远判 insufficient（实测踩过）。共识验证的本质是"至少两个独立证据"，
+    不是"必须是两类不同的验证手段"——同类的两条不同规则也是独立证据。
+    """
     ext = [c for c in checks if c.kind in ("rule", "tool", "human")]
-    kinds = {c.kind for c in ext}
+    independent = {c.name for c in ext}
     passed = all(c.passed for c in ext) if require_all_pass else any(c.passed for c in ext)
-    insufficient = len(kinds) < require_kinds or not ext
+    insufficient = len(independent) < min_independent or not ext
     ok = (not insufficient) and passed
     reason = "" if ok else ("insufficient" if insufficient else "failed")
     return VerifyResult(ok=ok, checks=checks, need_human=any(c.kind == "human" for c in checks),

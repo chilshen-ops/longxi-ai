@@ -155,7 +155,16 @@ python tests/test_m0_benchmark.py             # M0 基准与完成度判据，�
 python tests/test_experience.py               # 经验体写入门槛 + 分层检索，当前 25/25
 python tests/test_verifier.py                 # 外部锚定验证器，当前 23/23
 python tests/test_baseline_eval.py            # 完成度基线判定逻辑，当前 11/11
+python tests/test_agent.py                    # 可用 Agent 检索/覆盖逻辑，当前 14/14
 python tools/completion_eval.py --selfcheck   # 完成度评测器自检（mock 求解器）
+
+# 可用 Agent 端到端自检（GPU；问答准确率 + 任务覆盖）：
+unset PYTHONPATH
+KSR_CHAT_MODEL=A:/default-workspace/qwen3-1.7b \
+  .venv-gpu/Scripts/python.exe tools/agent.py --selftest
+# 单独问一句 / 交办一个任务：
+  .venv-gpu/Scripts/python.exe tools/agent.py --ask "3306 是哪个端口"
+  .venv-gpu/Scripts/python.exe tools/agent.py --task "给站点 8001 加健康检查" --type 服务部署 --domain web
 
 # 真模型完成度对照（GPU venv、清 PYTHONPATH；约 40 条 / 8 分钟）：
 unset PYTHONPATH
@@ -216,6 +225,7 @@ python tests/test_m0_benchmark.py       # 26/26
 python tests/test_experience.py         # 25/25
 python tests/test_verifier.py           # 23/23
 python tests/test_baseline_eval.py      # 11/11
+python tests/test_agent.py              # 14/14
 python tools/ksr_calc.py --selfcheck    # 退出码 0
 ```
 

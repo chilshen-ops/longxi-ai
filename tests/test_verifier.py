@@ -36,11 +36,19 @@ def test_external_anchor():
     self_only = verify([Check("self", "我觉得行", True)])
     check("self_only_rejected", not self_only.ok)
 
-    # 只有一类外部判据 -> 不通过（无共识）
-    one_kind = verify([Check("rule", "r1", True), Check("rule", "r2", True)])
-    check("one_kind_rejected", not one_kind.ok)
+    # 两条不同名的独立规则 -> 通过（共识=≥2 个独立证据，不要求不同 kind）
+    two_rules = verify([Check("rule", "r1", True), Check("rule", "r2", True)])
+    check("two_independent_rules_accepted", two_rules.ok)
 
-    # 两类外部判据且全过 -> 通过
+    # 只有一条判据 -> 不通过（无共识）
+    one = verify([Check("rule", "only", True)])
+    check("single_anchor_rejected", not one.ok and one.reject_reason == "insufficient")
+
+    # 同名判据重复 -> 只算一条独立证据，不通过
+    dup = verify([Check("rule", "same", True), Check("rule", "same", True)])
+    check("duplicate_name_not_independent", not dup.ok)
+
+    # 混合外部判据且全过 -> 通过
     two = verify([Check("rule", "r1", True), Check("tool", "t1", True)])
     check("two_kinds_accepted", two.ok)
     check("anchors_exclude_self", all(a["kind"] != "self" for a in two.anchors()))
